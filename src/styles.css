@@ -68,27 +68,28 @@
 }
 
 :root {
+  /* Coffee + Design Rabbit Hole brand: white-rabbit-on-ink logo, kissaten minimal */
   --radius: 0.25rem;
-  --background: oklch(0.96 0.015 80);
-  --foreground: oklch(0.22 0.03 50);
-  --card: oklch(0.985 0.01 80);
-  --card-foreground: oklch(0.22 0.03 50);
-  --popover: oklch(0.985 0.01 80);
-  --popover-foreground: oklch(0.22 0.03 50);
-  --primary: oklch(0.3 0.05 45);
-  --primary-foreground: oklch(0.96 0.015 80);
-  --secondary: oklch(0.9 0.025 75);
-  --secondary-foreground: oklch(0.22 0.03 50);
-  --muted: oklch(0.92 0.02 78);
-  --muted-foreground: oklch(0.48 0.03 55);
-  --accent: oklch(0.62 0.12 55);
-  --accent-foreground: oklch(0.98 0.01 80);
+  --background: oklch(0.165 0.008 70);
+  --foreground: oklch(0.945 0.02 85);
+  --card: oklch(0.205 0.01 70);
+  --card-foreground: oklch(0.945 0.02 85);
+  --popover: oklch(0.205 0.01 70);
+  --popover-foreground: oklch(0.945 0.02 85);
+  --primary: oklch(0.93 0.018 85);
+  --primary-foreground: oklch(0.17 0.008 70);
+  --secondary: oklch(0.25 0.012 70);
+  --secondary-foreground: oklch(0.93 0.018 85);
+  --muted: oklch(0.24 0.012 70);
+  --muted-foreground: oklch(0.7 0.02 80);
+  --accent: oklch(0.74 0.12 128);
+  --accent-foreground: oklch(0.17 0.008 70);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.98 0 0);
-  --border: oklch(0.84 0.025 70);
-  --input: oklch(0.84 0.025 70);
-  --ring: oklch(0.62 0.12 55);
-  --overlay: oklch(0.15 0.02 50 / 0.62);
+  --border: oklch(0.945 0.02 85 / 14%);
+  --input: oklch(0.945 0.02 85 / 18%);
+  --ring: oklch(0.74 0.12 128);
+  --overlay: oklch(0.12 0.006 70 / 0.66);
 }
 
 .dark {
