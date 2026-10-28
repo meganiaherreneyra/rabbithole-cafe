@@ -134,6 +134,7 @@
 
   h1,h2,h3 { font-family: var(--font-display); }
   html { scroll-behavior: smooth; }
+  section[id] { scroll-margin-top: 4.5rem; }
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
