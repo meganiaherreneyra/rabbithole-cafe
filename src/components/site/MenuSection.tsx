@@ -1,11 +1,11 @@
 import { useState } from "react";
-import { Clock, UtensilsCrossed } from "lucide-react";
+import { Clock } from "lucide-react";
 import { MENU } from "./cafe-data";
 import { SectionHeading } from "./SignaturesSection";
 
 export function MenuSection() {
-  const [active, setActive] = useState(MENU[0].id);
-  const category = MENU.find((c) => c.id === active) ?? MENU[0];
+  const [active, setActive] = useState<string>(MENU[0]!.id);
+  const category = MENU.find((c) => c.id === active) ?? MENU[0]!;
 
   return (
     <section id="menu" className="border-t border-border bg-card/40 py-20 sm:py-24">
