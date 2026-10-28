@@ -48,13 +48,7 @@ export function MenuSection() {
               <div key={g.group} className="grid gap-8 md:grid-cols-[220px_1fr]">
                 <div>
                   <h3 className="flex items-start gap-2 font-display text-2xl font-semibold tracking-tight">
-                    {g.id === undefined ? null : null}
-                    <span>
-                      {g.group}
-                      {g.group.includes("Fusion") || g.group.includes("Noodles") || g.group.includes("Rice") || g.group.includes("Snacks") ? (
-                        <UtensilsCrossed className="ml-1 inline h-4 w-4 text-accent" aria-hidden />
-                      ) : null}
-                    </span>
+                    <span>{g.group}</span>
                   </h3>
                   {g.prep ? (
                     <p className="mt-2 inline-flex items-center gap-1.5 font-sans text-[11px] uppercase tracking-[0.12em] text-muted-foreground">
