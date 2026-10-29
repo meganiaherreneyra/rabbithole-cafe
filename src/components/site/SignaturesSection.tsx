@@ -29,7 +29,9 @@ export function SignaturesSection() {
                   src={d.photo}
                   alt={`${d.name} — a Coffee + Design Rabbit Hole signature drink`}
                   loading="lazy"
-                  className="aspect-[4/5] w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                  width={1024}
+                  height={1280}
+                  className="aspect-[4/5] w-full object-cover object-center transition-transform duration-500 motion-safe:group-hover:scale-[1.03]"
                 />
               </div>
               <div className="mt-4 flex items-baseline justify-between gap-4">

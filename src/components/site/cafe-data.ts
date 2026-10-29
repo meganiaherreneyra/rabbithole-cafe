@@ -1,11 +1,11 @@
 import storefrontAsset from "@/assets/storefront.jpg.asset.json";
 import logoAsset from "@/assets/rabbit-hole-logo.png.asset.json";
-import seoulAsset from "@/assets/seoul-einspanner.jpg.asset.json";
-import limasawaAsset from "@/assets/limasawa.jpg.asset.json";
-import matchaOatAsset from "@/assets/matcha-oat-latte.jpg.asset.json";
-import acapulcoAsset from "@/assets/acapulco-hot.jpg.asset.json";
-import coldBrewAsset from "@/assets/vanilla-oat-cold-brew.jpg.asset.json";
-import laTrinidadAsset from "@/assets/la-trinidad.jpg.asset.json";
+import seoulPhoto from "@/assets/seoul-einspanner-hq.jpg";
+import limasawaPhoto from "@/assets/limasawa-hq.jpg";
+import matchaOatPhoto from "@/assets/matcha-oat-latte-hq.jpg";
+import acapulcoPhoto from "@/assets/acapulco-hot-hq.jpg";
+import coldBrewPhoto from "@/assets/vanilla-oat-cold-brew-centered.jpg";
+import laTrinidadPhoto from "@/assets/la-trinidad-hq.jpg";
 
 export const LOGO_URL = logoAsset.url;
 export const STOREFRONT_URL = storefrontAsset.url;
@@ -36,40 +36,40 @@ export const SIGNATURE_DRINKS: Drink[] = [
     name: "Seoul Einspänner",
     blurb: "RH's day one icon. Korean cafe hit of Viennese origins: long black with thick, sweet Einspänner cream topped with Dalgona candy. Like drinking melted coffee ice cream.",
     price: 195,
-    photo: seoulAsset.url,
+    photo: seoulPhoto,
     note: "Hot / Iced",
   },
   {
     name: "Limasawa",
     blurb: "Our flagship. Spanish latte with a touch of history — Torrefacto-style dark roast with spices inspired by what the Spaniards gathered in the Magellan Expedition of 1519.",
     price: 185,
-    photo: limasawaAsset.url,
+    photo: limasawaPhoto,
     note: "Hot / Iced",
   },
   {
     name: "Matcha Oat Latte",
     blurb: "What RH is known for: serious premium matcha. Our Uji ceremonial quality matcha blended with Oatside oat milk, and may be sweetened using kuromitsu.",
     price: 265,
-    photo: matchaOatAsset.url,
+    photo: matchaOatPhoto,
     note: "Hot / Iced · Dairy -40 · Standard -30 · Make it dirty +50",
   },
   {
     name: "Acapulco Hot",
     blurb: "Chocolate came to our shores via the Manila–Acapulco trade. This RH original spiced hot chocolate features a fusion of South American and Southeast Asian flavors.",
     price: 215,
-    photo: acapulcoAsset.url,
+    photo: acapulcoPhoto,
   },
   {
     name: "Vanilla Oat Cold Brew",
     blurb: "Our signature cold brew blended with creamy oat milk and a hint of natural vanilla for a smooth, mellow sweetness. Balanced, refreshing, and refined.",
     price: 195,
-    photo: coldBrewAsset.url,
+    photo: coldBrewPhoto,
   },
   {
     name: "La Trinidad",
     blurb: "A delightful beverage featuring home-made strawberry puree blended with dairy milk and topped with vanilla sweet cream.",
     price: 195,
-    photo: laTrinidadAsset.url,
+    photo: laTrinidadPhoto,
     note: "Hot / Iced · Make it Ichigo Matcha: Ceremonial +70 / Standard +40",
   },
 ];
