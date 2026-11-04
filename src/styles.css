@@ -51,6 +51,8 @@
   --color-input: var(--input);
   --color-ring: var(--ring);
   --color-overlay: var(--overlay);
+  --color-film-background: var(--film-background);
+  --color-film-foreground: var(--film-foreground);
   --color-ring-offset-background: var(--background);
   --color-chart-1: var(--chart-1);
   --color-chart-2: var(--chart-2);
@@ -90,6 +92,49 @@
   --input: oklch(0.945 0.02 85 / 18%);
   --ring: oklch(0.74 0.12 128);
   --overlay: oklch(0.12 0.006 70 / 0.66);
+  --film-background: oklch(0.945 0.02 85);
+  --film-foreground: oklch(0.25 0.028 128);
+  --film-muted: oklch(0.46 0.025 100);
+}
+
+/* An additive editorial interlude; the original site theme stays untouched. */
+.matcha-film {
+  position: relative;
+  height: 300svh;
+  background: var(--film-background);
+  color: var(--film-foreground);
+}
+.matcha-film-pin {
+  position: sticky;
+  top: 64px;
+  height: calc(100svh - 64px);
+  min-height: 330px;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  gap: 16px;
+  padding: 28px 24px 20px;
+  text-align: center;
+}
+.matcha-film-heading { max-width: 540px; margin: 0 auto; }
+.matcha-film-copy { color: var(--film-muted); }
+.matcha-film-stage { min-height: 0; display: flex; align-items: center; justify-content: center; }
+.matcha-film-media { display: block; width: auto; height: 100%; max-width: 100%; max-height: 720px; aspect-ratio: 9 / 16; object-fit: contain; }
+.matcha-film-footer { min-height: 36px; display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+.matcha-film[data-mode="scroll"] .matcha-film-footer { opacity: 0; visibility: hidden; transition: opacity 250ms ease; }
+.matcha-film[data-mode="scroll"][data-complete="true"] .matcha-film-footer { opacity: 1; visibility: visible; }
+.matcha-film-link { color: var(--film-foreground); font-size: 11px; text-transform: uppercase; border-radius: 0; }
+.matcha-film[data-mode="still"], .matcha-film[data-mode="manual"] { height: auto; }
+.matcha-film[data-mode="still"] .matcha-film-pin, .matcha-film[data-mode="manual"] .matcha-film-pin { position: relative; top: 0; }
+@media (max-height: 600px) {
+  .matcha-film-pin { padding: 12px 16px; gap: 8px; }
+  .matcha-film-heading h2 { font-size: 24px; }
+  .matcha-film-copy { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .matcha-film-footer { transition: none; }
+  html { scroll-behavior: auto; }
+  .matcha-film { height: auto; }
+  .matcha-film-pin { position: relative; top: 0; }
 }
 
 .dark {
