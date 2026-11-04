@@ -120,6 +120,8 @@
 .matcha-film-stage { min-height: 0; display: flex; align-items: center; justify-content: center; }
 .matcha-film-media { display: block; width: auto; height: 100%; max-width: 100%; max-height: 720px; aspect-ratio: 9 / 16; object-fit: contain; }
 .matcha-film-footer { min-height: 36px; display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+.matcha-film[data-mode="scroll"] .matcha-film-footer { opacity: 0; visibility: hidden; transition: opacity 250ms ease; }
+.matcha-film[data-mode="scroll"][data-complete="true"] .matcha-film-footer { opacity: 1; visibility: visible; }
 .matcha-film-link { color: var(--film-foreground); font-size: 11px; text-transform: uppercase; border-radius: 0; }
 .matcha-film[data-mode="still"], .matcha-film[data-mode="manual"] { height: auto; }
 .matcha-film[data-mode="still"] .matcha-film-pin, .matcha-film[data-mode="manual"] .matcha-film-pin { position: relative; top: 0; }
@@ -129,6 +131,7 @@
   .matcha-film-copy { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
+  .matcha-film-footer { transition: none; }
   html { scroll-behavior: auto; }
   .matcha-film { height: auto; }
   .matcha-film-pin { position: relative; top: 0; }
