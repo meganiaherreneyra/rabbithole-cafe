@@ -38,7 +38,7 @@ export function MatchaFilmSection() {
       if (!sticky) return;
       const distance = section.offsetHeight - sticky.offsetHeight;
       const progress = (64 - rect.top) / Math.max(1, distance);
-      section.dataset.complete = String(progress >= 0.85);
+      section.dataset['complete'] = String(progress >= 0.85);
       // Do not interrupt an in-flight decode; seeked catches up to the latest scroll position.
       if (video.seeking) return;
       const target = matchaFrameTime(progress, video.duration);

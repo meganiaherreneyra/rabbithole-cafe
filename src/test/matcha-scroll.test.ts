@@ -9,7 +9,6 @@ describe("uploaded matcha film scroll mapping", () => {
   it("advances and reverses to the corresponding frame", () => {
     expect(matchaFrameTime(0.425, 10)).toBeCloseTo((10 - 1 / 24) / 2);
     expect(matchaFrameTime(0.2, 10)).toBeLessThan(matchaFrameTime(0.7, 10));
-    expect(matchaFrameTime(0.425, 10)).toBe(matchaFrameTime(0.425, 10));
   });
   it("holds the last displayable frame at the bottom", () => {
     expect(matchaFrameTime(1, 10)).toBeCloseTo(10 - 1 / 24);
