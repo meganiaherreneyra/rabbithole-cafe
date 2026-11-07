@@ -23,7 +23,7 @@ export function RotatingSeal({ logo, className = "" }: { logo: string; className
       <svg viewBox="0 0 100 100" className="seal-spin absolute inset-0 h-full w-full text-foreground/80">
         <defs><path id="seal-circle" d="M50 50 m-38 0 a38 38 0 1 1 76 0 a38 38 0 1 1 -76 0" /></defs>
         <text fontSize="7.6" letterSpacing="1.5" fill="currentColor" fontFamily="Manrope, sans-serif" fontWeight="700">
-          <textPath href="#seal-circle">CURIOUSER AND CURIOUSER · RABBIT HOLE · </textPath>
+          <textPath href="#seal-circle" textLength="232" lengthAdjust="spacing">CURIOUSER AND CURIOUSER · RABBIT HOLE · </textPath>
         </text>
       </svg>
       <img src={logo} alt="" className="absolute inset-[30%] h-[40%] w-[40%] rounded-full object-cover" />

@@ -30,7 +30,7 @@ export function SignaturesSection() {
         </div>
 
         {featured ? (
-          <article className="group mb-10 grid overflow-hidden rounded-xl border border-border bg-card md:grid-cols-2">
+          <article className="group mb-10 grid overflow-hidden rounded-xl border border-border bg-card md:max-h-[540px] md:grid-cols-2">
             <div className="relative overflow-hidden">
               <img src={featured.photo} alt={`${featured.name} — a Coffee + Design Rabbit Hole signature drink`} width={1024} height={1280} className="aspect-[4/5] h-full w-full object-cover object-center transition-transform duration-700 motion-safe:group-hover:scale-[1.03] md:aspect-auto" />
               <span className="absolute left-4 top-4 rounded-full bg-cherry px-3 py-1 font-sans text-[10px] font-bold uppercase tracking-[0.2em] text-cherry-foreground">Day-one icon</span>
