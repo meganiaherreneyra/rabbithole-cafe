@@ -12,7 +12,7 @@ export function Hero() {
       />
       <div className="absolute inset-0 bg-gradient-to-t from-background via-overlay to-transparent" />
       <div className="absolute inset-0 bg-gradient-to-r from-background/70 to-transparent" />
-      <RotatingSeal logo={LOGO_URL} className="absolute right-6 top-24 hidden sm:block lg:right-16" />
+      <div className="absolute right-6 top-24 z-10 hidden sm:block lg:right-16"><RotatingSeal logo={LOGO_URL} /></div>
       <div className="relative mx-auto w-full max-w-6xl px-4 pb-16 pt-24 sm:px-6">
         <div className="rise inline-flex items-center gap-3 rounded-full border border-border bg-background/60 px-3.5 py-1.5 font-sans text-xs backdrop-blur-md">
           <span className="inline-flex items-center gap-1.5">
