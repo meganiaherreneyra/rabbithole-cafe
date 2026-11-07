@@ -51,6 +51,9 @@
   --color-input: var(--input);
   --color-ring: var(--ring);
   --color-overlay: var(--overlay);
+  --color-cherry: var(--cherry);
+  --color-cherry-foreground: var(--cherry-foreground);
+  --color-oat: var(--oat);
   --color-film-background: var(--film-background);
   --color-film-foreground: var(--film-foreground);
   --color-ring-offset-background: var(--background);
@@ -72,26 +75,29 @@
 :root {
   /* Coffee + Design Rabbit Hole brand: white-rabbit-on-ink logo, kissaten minimal */
   --radius: 0.25rem;
-  --background: oklch(0.165 0.008 70);
-  --foreground: oklch(0.945 0.02 85);
-  --card: oklch(0.205 0.01 70);
+  --background: oklch(0.19 0.018 55);
+  --foreground: oklch(0.95 0.025 85);
+  --card: oklch(0.235 0.02 58);
   --card-foreground: oklch(0.945 0.02 85);
-  --popover: oklch(0.205 0.01 70);
+  --popover: oklch(0.235 0.02 58);
   --popover-foreground: oklch(0.945 0.02 85);
   --primary: oklch(0.93 0.018 85);
   --primary-foreground: oklch(0.17 0.008 70);
-  --secondary: oklch(0.25 0.012 70);
+  --secondary: oklch(0.29 0.022 60);
   --secondary-foreground: oklch(0.93 0.018 85);
   --muted: oklch(0.24 0.012 70);
-  --muted-foreground: oklch(0.7 0.02 80);
-  --accent: oklch(0.74 0.12 128);
+  --muted-foreground: oklch(0.76 0.03 78);
+  --accent: oklch(0.78 0.13 128);
   --accent-foreground: oklch(0.17 0.008 70);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.98 0 0);
   --border: oklch(0.945 0.02 85 / 14%);
   --input: oklch(0.945 0.02 85 / 18%);
   --ring: oklch(0.74 0.12 128);
-  --overlay: oklch(0.12 0.006 70 / 0.66);
+  --overlay: oklch(0.14 0.015 55 / 0.62);
+  --cherry: oklch(0.66 0.19 22);
+  --cherry-foreground: oklch(0.98 0.01 85);
+  --oat: oklch(0.86 0.04 80);
   --film-background: oklch(0.945 0.02 85);
   --film-foreground: oklch(0.25 0.028 128);
   --film-muted: oklch(0.46 0.025 100);
@@ -118,7 +124,10 @@
 .matcha-film-heading { max-width: 540px; margin: 0 auto; }
 .matcha-film-copy { color: var(--film-muted); }
 .matcha-film-stage { min-height: 0; display: flex; align-items: center; justify-content: center; }
-.matcha-film-media { display: block; width: auto; height: 100%; max-width: 100%; max-height: 720px; aspect-ratio: 9 / 16; object-fit: contain; }
+.matcha-film-media { display: block; width: auto; height: calc(100% - 28px); max-width: 100%; max-height: 720px; aspect-ratio: 9 / 16; object-fit: contain; }
+.matcha-film-stage { flex-direction: column; gap: 10px; margin: 0; }
+.matcha-film-frame { border-radius: 18px; box-shadow: 0 30px 60px -30px oklch(0.25 0.03 128 / 0.45), 0 0 0 1px oklch(0.25 0.028 128 / 0.12); }
+.matcha-film-caption { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--film-muted); }
 .matcha-film-footer { min-height: 36px; display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
 .matcha-film[data-mode="scroll"] .matcha-film-footer { opacity: 0; visibility: hidden; transition: opacity 250ms ease; }
 .matcha-film[data-mode="scroll"][data-complete="true"] .matcha-film-footer { opacity: 1; visibility: visible; }
@@ -184,4 +193,23 @@
     background-color: var(--color-background);
     color: var(--color-foreground);
   }
+}
+
+/* Paper grain + motion */
+body::before {
+  content: ""; position: fixed; inset: 0; z-index: 60; pointer-events: none; opacity: 0.06; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes hero-zoom { from { transform: scale(1.06); } to { transform: scale(1); } }
+@keyframes spin-slow { to { transform: rotate(360deg); } }
+.rise { animation: rise 800ms cubic-bezier(.2,.7,.2,1) both; }
+.rise-1 { animation-delay: 90ms; } .rise-2 { animation-delay: 180ms; } .rise-3 { animation-delay: 280ms; }
+.hero-zoom { animation: hero-zoom 1800ms ease-out both; }
+.seal-spin { animation: spin-slow 28s linear infinite; }
+:focus-visible { outline-color: var(--ring); }
+@media (prefers-reduced-motion: reduce) {
+  .rise, .hero-zoom, .seal-spin { animation: none; }
 }
