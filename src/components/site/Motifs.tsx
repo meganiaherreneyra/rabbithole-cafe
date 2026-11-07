@@ -19,7 +19,7 @@ export function Carrot({ className = "" }: { className?: string }) {
 
 export function RotatingSeal({ logo, className = "" }: { logo: string; className?: string }) {
   return (
-    <div className={`relative h-28 w-28 ${className}`} aria-hidden>
+    <div className={`h-28 w-28 ${className || "relative"}`} aria-hidden>
       <svg viewBox="0 0 100 100" className="seal-spin absolute inset-0 h-full w-full text-foreground/80">
         <defs><path id="seal-circle" d="M50 50 m-38 0 a38 38 0 1 1 76 0 a38 38 0 1 1 -76 0" /></defs>
         <text fontSize="8.4" letterSpacing="2.6" fill="currentColor" fontFamily="Manrope, sans-serif" fontWeight="700">

@@ -215,7 +215,7 @@ export function MenuSection() {
                 <SheetTitle className="font-display text-3xl font-semibold leading-tight tracking-tight text-foreground">{selected.item.name}</SheetTitle>
                 <SheetDescription className="font-display text-2xl text-accent">₱{selected.item.price}</SheetDescription>
               </SheetHeader>
-              <div className="space-y-6 px-4 pb-8">
+              <div className="space-y-6 pb-8">
                 {selected.item.desc ? <p className="font-sans text-sm leading-relaxed text-foreground/85">{selected.item.desc}</p> : null}
                 {selected.item.prep ?? selected.groupPrep ? (
                   <p className="inline-flex items-center gap-2 font-sans text-xs uppercase tracking-[0.12em] text-muted-foreground">
