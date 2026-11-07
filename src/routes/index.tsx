@@ -7,6 +7,7 @@ import { MenuSection } from "@/components/site/MenuSection";
 import { ReviewsSection } from "@/components/site/ReviewsSection";
 import { VisitSection } from "@/components/site/VisitSection";
 import { ReserveSection } from "@/components/site/ReserveSection";
+import { FloatingActions } from "@/components/site/FloatingActions";
 import { Footer } from "@/components/site/Footer";
 
 export const Route = createFileRoute("/")({
@@ -39,7 +40,7 @@ export const Route = createFileRoute("/")({
 
 function Index() {
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className="min-h-screen bg-background pb-16 text-foreground md:pb-0">
       <Header />
       <main>
         <Hero />
@@ -51,6 +52,7 @@ function Index() {
         <ReserveSection />
       </main>
       <Footer />
+      <FloatingActions />
     </div>
   );
 }

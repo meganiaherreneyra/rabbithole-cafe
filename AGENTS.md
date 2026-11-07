@@ -10,3 +10,4 @@
 <!-- LOVABLE:END -->
 
 - Keep the matcha film in a self-contained additive section with requestAnimationFrame-driven, metadata-gated seeking and native playback fallback, so existing café sections remain independent and scroll updates do not re-render React.
+- Menu filter chips come from `menu-tags.ts`, which derives labels only from words already in the menu copy; never hand-add dietary tags (why: no invented claims).

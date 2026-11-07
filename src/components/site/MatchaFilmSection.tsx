@@ -87,13 +87,14 @@ export function MatchaFilmSection() {
           <h2 id="matcha-film-title" className="mt-2 font-display text-3xl font-semibold sm:text-4xl">Crafted to perfection</h2>
           <p className="matcha-film-copy mt-3 font-sans text-sm leading-relaxed">Premium matcha, creamy oat milk, and a moment worth slowing down. Every layer carefully crafted.</p>
         </div>
-        <div className="matcha-film-stage">
+        <figure className="matcha-film-stage">
           {mode === "still" || failed ? (
-            <img src={finalFrame.url} width={720} height={1280} alt="Completed matcha oat latte with silky white cold foam" className="matcha-film-media" />
+            <img src={finalFrame.url} width={720} height={1280} alt="Completed matcha oat latte with silky white cold foam" className="matcha-film-media matcha-film-frame" />
           ) : (
-            <video ref={videoRef} src={film.url} poster={firstFrame.url} width={720} height={1280} muted playsInline preload="metadata" controls={mode === "manual"} aria-label="Matcha oat latte preparation" className="matcha-film-media" onError={() => setFailed(true)} />
+            <video ref={videoRef} src={film.url} poster={firstFrame.url} width={720} height={1280} muted playsInline preload="metadata" controls={mode === "manual"} aria-label="Matcha oat latte preparation" className="matcha-film-media matcha-film-frame" onError={() => setFailed(true)} />
           )}
-        </div>
+          <figcaption className="matcha-film-caption font-sans">Matcha Oat Latte · Uji ceremonial matcha + Oatside oat milk · ₱265</figcaption>
+        </figure>
         <div className="matcha-film-footer">
           {mode === "still" && !failed ? <Button variant="ghost" className="matcha-film-link" onClick={() => setMode("manual")}><Play />Play film</Button> : null}
           <Button asChild variant="ghost" className="matcha-film-link"><a href="#menu">Discover our menu<ArrowUpRight /></a></Button>
