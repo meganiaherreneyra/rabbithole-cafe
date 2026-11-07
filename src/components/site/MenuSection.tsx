@@ -6,7 +6,7 @@ import { categoryTags, filterCategory, menuItemTags, type MenuTag } from "./menu
 import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle } from "@/components/ui/sheet";
 import { useIsMobile } from "@/hooks/use-mobile";
 
-type Selected = { item: MenuItem; group: string; groupPrep?: string; category: string; note?: string };
+type Selected = { item: MenuItem; group: string; groupPrep?: string | undefined; category: string; note?: string | undefined };
 
 export function MenuSection() {
   const [active, setActive] = useState<string>(MENU[0]!.id);
