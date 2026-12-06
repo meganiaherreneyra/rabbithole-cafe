@@ -1,5 +1,5 @@
 import { Clock, ExternalLink, MapPin, Navigation } from "lucide-react";
-import { CAFE } from "./cafe-data";
+import { CAFE, CAFE_PHOTOS } from "./cafe-data";
 import { SectionHeading } from "./SignaturesSection";
 
 export function VisitSection() {
@@ -46,6 +46,9 @@ export function VisitSection() {
                 <ExternalLink className="h-3.5 w-3.5" aria-hidden />
               </a>
             </div>
+            <figure className="max-w-[308px] overflow-hidden rounded-sm border border-border">
+              <img src={CAFE_PHOTOS.windowSeating} alt="Table seating by the front windows at Coffee + Design Rabbit Hole" width={308} height={310} loading="lazy" decoding="async" className="block h-auto w-full" />
+            </figure>
           </div>
           <div className="overflow-hidden rounded-sm border border-border bg-card">
             <iframe

@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { ChevronRight, Clock, Search, X } from "lucide-react";
-import { MENU, type MenuItem } from "./cafe-data";
+import { CAFE_PHOTOS, MENU, type MenuItem } from "./cafe-data";
 import { SectionHeading } from "./SignaturesSection";
 import { categoryTags, filterCategory, menuItemTags, type MenuTag } from "./menu-tags";
 import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle } from "@/components/ui/sheet";
@@ -45,6 +45,15 @@ export function MenuSection() {
           title="Everything we brew, whisk & plate"
           blurb="Transcribed from the menus on our counter. Prices in Philippine pesos, inclusive of service."
         />
+
+        <div className="mb-8 flex flex-wrap items-start gap-3 sm:gap-4">
+          <figure className="w-[calc(50%-0.375rem)] max-w-[308px] overflow-hidden rounded-sm border border-border">
+            <img src={CAFE_PHOTOS.litRabbitSign} alt="Rabbit Hole rabbit sign set into the café's wooden shelves" width={308} height={379} loading="lazy" decoding="async" className="block h-auto w-full" />
+          </figure>
+          <figure className="w-[calc(50%-0.375rem)] max-w-[308px] overflow-hidden rounded-sm border border-border">
+            <img src={CAFE_PHOTOS.serviceCounter} alt="Service counter and display inside Coffee + Design Rabbit Hole" width={308} height={385} loading="lazy" decoding="async" className="block h-auto w-full" />
+          </figure>
+        </div>
 
         <div className="grid gap-8 lg:grid-cols-[220px_1fr] lg:gap-12">
           <aside className="lg:sticky lg:top-24 lg:self-start">

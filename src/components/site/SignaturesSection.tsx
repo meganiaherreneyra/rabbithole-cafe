@@ -1,5 +1,5 @@
 import { ArrowDown } from "lucide-react";
-import { SIGNATURE_DRINKS } from "./cafe-data";
+import { CAFE_PHOTOS, SIGNATURE_DRINKS } from "./cafe-data";
 import { Carrot } from "./Motifs";
 
 function SectionHeading({ kicker, title, blurb }: { kicker: string; title: string; blurb?: string }) {
@@ -27,6 +27,15 @@ export function SignaturesSection() {
           <a href="#menu" className="mb-10 inline-flex items-center gap-2 rounded-md border border-border px-4 py-2.5 font-sans text-[11px] font-bold uppercase tracking-[0.15em] hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
             Browse full menu <ArrowDown className="h-3.5 w-3.5" aria-hidden />
           </a>
+        </div>
+
+        <div className="mb-10 flex flex-wrap items-start gap-3 sm:gap-4">
+          <figure className="w-[calc(50%-0.375rem)] max-w-[308px] overflow-hidden rounded-sm border border-border">
+            <img src={CAFE_PHOTOS.counterRoom} alt="Coffee bar and wooden shelving inside Coffee + Design Rabbit Hole" width={308} height={362} loading="lazy" decoding="async" className="block h-auto w-full" />
+          </figure>
+          <figure className="w-[calc(50%-0.375rem)] max-w-[308px] overflow-hidden rounded-sm border border-border">
+            <img src={CAFE_PHOTOS.cafeSeating} alt="Seating area and counter inside Coffee + Design Rabbit Hole" width={308} height={378} loading="lazy" decoding="async" className="block h-auto w-full" />
+          </figure>
         </div>
 
         {featured ? (

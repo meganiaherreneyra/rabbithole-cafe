@@ -1,5 +1,11 @@
 import storefrontAsset from "@/assets/storefront.jpg.asset.json";
 import logoAsset from "@/assets/rabbit-hole-logo.png.asset.json";
+import storefrontSign from "@/assets/rabbit-hole-storefront-sign.jpg.asset.json";
+import windowSeating from "@/assets/rabbit-hole-window-seating.jpg.asset.json";
+import counterRoom from "@/assets/rabbit-hole-counter-room.jpg.asset.json";
+import cafeSeating from "@/assets/rabbit-hole-cafe-seating.jpg.asset.json";
+import litRabbitSign from "@/assets/rabbit-hole-lit-sign.jpg.asset.json";
+import serviceCounter from "@/assets/rabbit-hole-service-counter.jpg.asset.json";
 import seoulPhoto from "@/assets/seoul-einspanner-hq.jpg";
 import limasawaPhoto from "@/assets/limasawa-hq.jpg";
 import matchaOatPhoto from "@/assets/matcha-oat-latte-hq.jpg";
@@ -9,6 +15,14 @@ import laTrinidadPhoto from "@/assets/la-trinidad-hq.jpg";
 
 export const LOGO_URL = logoAsset.url;
 export const STOREFRONT_URL = storefrontAsset.url;
+export const CAFE_PHOTOS = {
+  storefrontSign: storefrontSign.url,
+  windowSeating: windowSeating.url,
+  counterRoom: counterRoom.url,
+  cafeSeating: cafeSeating.url,
+  litRabbitSign: litRabbitSign.url,
+  serviceCounter: serviceCounter.url,
+} as const;
 
 export const CAFE = {
   name: "Coffee + Design Rabbit Hole",

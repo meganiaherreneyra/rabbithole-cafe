@@ -7,3 +7,6 @@
 - [x] Palette, grain, motifs, header active state + mobile menu, hero pill/entrance
 - [x] Interactive menu: rail, search, chips, detail drawer, empty state
 - [x] Signatures featured card + CTA, matcha caption/frame, back-to-top, mobile action bar
+# Real café photos
+- [x] Place the six original café photos across the opening, signatures, menu, and visit sections without adding a gallery.
+- [x] Preserve uncropped framing where practical and verify photo/video loading plus the existing menu and navigation interactions.
