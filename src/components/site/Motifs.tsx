@@ -1,4 +1,6 @@
 /** Small rabbit-hole flourishes: a dotted burrow path and a rotating seal. */
+import { PhotoImage } from "./PhotoImage";
+
 export function DottedPath({ className = "" }: { className?: string }) {
   return (
     <svg viewBox="0 0 600 40" className={className} aria-hidden fill="none">
@@ -26,7 +28,7 @@ export function RotatingSeal({ logo, className = "" }: { logo: string; className
           <textPath href="#seal-circle" textLength="232" lengthAdjust="spacing">CURIOUSER AND CURIOUSER · RABBIT HOLE · </textPath>
         </text>
       </svg>
-      <img src={logo} alt="" className="absolute inset-[30%] h-[40%] w-[40%] rounded-full object-cover" />
+      <PhotoImage src={logo} alt="" fallbackIconOnly className="absolute inset-[30%] h-[40%] w-[40%] rounded-full object-cover" />
     </div>
   );
 }

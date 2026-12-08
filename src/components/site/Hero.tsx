@@ -1,20 +1,22 @@
 import { ArrowDown, Clock, MapPin, Star } from "lucide-react";
 import { CAFE, CAFE_PHOTOS, LOGO_URL } from "./cafe-data";
 import { DottedPath, RotatingSeal } from "./Motifs";
+import { PhotoImage } from "./PhotoImage";
 
 export function Hero() {
   return (
     <section id="top" className="relative flex min-h-[92vh] items-end overflow-hidden pt-16">
-      <img
+      <PhotoImage
         src={CAFE_PHOTOS.storefrontSign}
         alt="The Coffee + Design Rabbit Hole storefront sign above the café entrance"
         width={308}
         height={310}
+        loading="eager"
         fetchPriority="high"
-        className="absolute inset-0 h-full w-full object-cover object-[center_24%] lg:inset-y-auto lg:left-auto lg:top-1/2 lg:right-16 lg:h-[min(52vh,420px)] lg:w-[min(32vw,420px)] lg:-translate-y-1/2 lg:object-contain lg:object-center"
+        className="absolute inset-x-0 top-16 mx-auto h-[310px] w-full max-w-[308px] object-contain object-center lg:inset-y-auto lg:left-auto lg:right-16 lg:top-1/2 lg:mx-0 lg:h-[310px] lg:w-[308px] lg:-translate-y-1/2"
       />
-      <div className="absolute inset-0 bg-gradient-to-t from-background via-overlay to-transparent" />
-      <div className="absolute inset-0 bg-gradient-to-r from-background/70 to-transparent" />
+      <div className="absolute inset-0 bg-gradient-to-t from-background via-background/45 to-background/10" />
+      <div className="absolute inset-0 bg-gradient-to-r from-background/50 to-transparent" />
       <div className="absolute right-6 top-24 z-10 hidden sm:block lg:right-16"><RotatingSeal logo={LOGO_URL} /></div>
       <div className="relative mx-auto w-full max-w-6xl px-4 pb-16 pt-24 sm:px-6 lg:pr-[28rem]">
         <div className="rise inline-flex items-center gap-3 rounded-full border border-border bg-background/60 px-3.5 py-1.5 font-sans text-xs backdrop-blur-md">

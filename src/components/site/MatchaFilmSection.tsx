@@ -5,6 +5,7 @@ import film from "@/assets/matcha-oat-latte-creation.mp4.asset.json";
 import firstFrame from "@/assets/matcha-creation-first.jpg.asset.json";
 import finalFrame from "@/assets/matcha-creation-final.jpg.asset.json";
 import { matchaFrameTime } from "./matcha-scroll";
+import { PhotoImage } from "./PhotoImage";
 
 export function MatchaFilmSection() {
   const sectionRef = useRef<HTMLElement>(null);
@@ -89,7 +90,7 @@ export function MatchaFilmSection() {
         </div>
         <figure className="matcha-film-stage">
           {mode === "still" || failed ? (
-            <img src={finalFrame.url} width={720} height={1280} alt="Completed matcha oat latte with silky white cold foam" className="matcha-film-media matcha-film-frame" />
+            <PhotoImage src={finalFrame.url} width={720} height={1280} alt="Completed matcha oat latte with silky white cold foam" className="matcha-film-media matcha-film-frame" />
           ) : (
             <video ref={videoRef} src={film.url} poster={firstFrame.url} width={720} height={1280} muted playsInline preload="metadata" controls={mode === "manual"} aria-label="Matcha oat latte preparation" className="matcha-film-media matcha-film-frame" onError={() => setFailed(true)} />
           )}

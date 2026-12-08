@@ -1,5 +1,6 @@
 import { Facebook, Instagram, MapPin, Star } from "lucide-react";
 import { CAFE, LOGO_URL } from "./cafe-data";
+import { PhotoImage } from "./PhotoImage";
 
 export function Footer() {
   return (
@@ -8,7 +9,7 @@ export function Footer() {
         <div className="grid gap-10 md:grid-cols-[1.4fr_1fr_1fr]">
           <div>
             <div className="flex items-center gap-3">
-              <img src={LOGO_URL} alt={`${CAFE.name} logo`} className="h-12 w-12 rounded-sm object-cover" />
+              <PhotoImage src={LOGO_URL} alt={`${CAFE.name} logo`} fallbackIconOnly className="h-12 w-12 rounded-sm object-cover" />
               <div className="leading-tight">
                 <p className="font-sans text-[10px] font-bold uppercase tracking-[0.25em] text-muted-foreground">
                   Coffee + Design

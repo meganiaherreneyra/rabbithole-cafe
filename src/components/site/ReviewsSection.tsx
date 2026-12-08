@@ -2,6 +2,24 @@ import { ExternalLink, Star } from "lucide-react";
 import { CAFE } from "./cafe-data";
 import { SectionHeading } from "./SignaturesSection";
 
+const REVIEW_EXCERPTS = [
+  {
+    author: "ct",
+    context: "Local Guide",
+    quote: "…I ended up ordering the Caffe Bombon instead, and it did not disappoint. It was well-balanced and not too sweet.",
+  },
+  {
+    author: "Tagasubok",
+    context: "Local Guide",
+    quote: "This cozy coffee shop, with its wooden furniture and cement walls, gives off a modern rustic vibe. It offers different table setups for various needs, including small round tables that can seat up to two and are ideal for working…",
+  },
+  {
+    author: "Julianna Santos",
+    context: "Google reviewer",
+    quote: "We ordered their signature drink iced limasawa for 185 pesos and their hot vietnamese ca phe sua for only 135. The drinks are okay naman for us only if you prefer the strong caffeine side…",
+  },
+];
+
 export function ReviewsSection() {
   return (
     <section id="reviews" className="border-t border-border py-20 sm:py-24">
@@ -54,6 +72,29 @@ export function ReviewsSection() {
                 See {CAFE.igHandle} on Instagram
               </a>
             </div>
+          </div>
+        </div>
+        <div className="mt-10">
+          <div className="mb-5 flex flex-wrap items-end justify-between gap-3 border-b border-border pb-3">
+            <h3 className="font-display text-2xl font-semibold tracking-tight">From Google Maps</h3>
+            <a href={CAFE.mapsUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 font-sans text-xs font-semibold text-accent underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
+              Read all reviews <ExternalLink className="h-3.5 w-3.5" aria-hidden />
+            </a>
+          </div>
+          <div className="grid gap-4 md:grid-cols-3">
+            {REVIEW_EXCERPTS.map((review) => (
+              <article key={review.author} className="flex flex-col border border-border bg-card/60 p-5">
+                <div className="flex items-center gap-1" role="img" aria-label="5 out of 5 stars">
+                  {Array.from({ length: 5 }).map((_, index) => (
+                    <Star key={index} className="h-3.5 w-3.5 fill-accent text-accent" aria-hidden />
+                  ))}
+                </div>
+                <blockquote className="mt-4 flex-1 font-sans text-sm leading-relaxed text-foreground/90">“{review.quote}”</blockquote>
+                <p className="mt-5 border-t border-border pt-3 font-sans text-xs font-semibold">
+                  {review.author}<span className="font-normal text-muted-foreground"> · {review.context} · Google Maps</span>
+                </p>
+              </article>
+            ))}
           </div>
         </div>
       </div>

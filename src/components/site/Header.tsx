@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { MapPin, Menu as MenuIcon } from "lucide-react";
 import { CAFE, LOGO_URL } from "./cafe-data";
 import { Sheet, SheetContent, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
+import { PhotoImage } from "./PhotoImage";
 
 const NAV = [
   { label: "Signatures", href: "#signatures" },
@@ -32,7 +33,7 @@ export function Header() {
     <header className="fixed inset-x-0 top-0 z-50 border-b border-border bg-background/80 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
         <a href="#top" className="flex min-w-0 items-center gap-3 rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
-          <img src={LOGO_URL} alt={`${CAFE.name} logo — white rabbit on ink`} className="h-10 w-10 shrink-0 rounded-md object-cover" />
+          <PhotoImage src={LOGO_URL} alt={`${CAFE.name} logo — white rabbit on ink`} loading="eager" fallbackIconOnly className="h-10 w-10 shrink-0 rounded-md object-cover" />
           <span className="min-w-0 leading-tight">
             <span className="block font-sans text-[10px] font-bold uppercase tracking-[0.25em] text-muted-foreground">Coffee + Design</span>
             <span className="block truncate font-display text-lg font-semibold tracking-tight">Rabbit Hole</span>

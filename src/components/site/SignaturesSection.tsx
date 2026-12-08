@@ -1,6 +1,7 @@
 import { ArrowDown } from "lucide-react";
 import { CAFE_PHOTOS, SIGNATURE_DRINKS } from "./cafe-data";
 import { Carrot } from "./Motifs";
+import { PhotoImage } from "./PhotoImage";
 
 function SectionHeading({ kicker, title, blurb }: { kicker: string; title: string; blurb?: string }) {
   return (
@@ -31,17 +32,17 @@ export function SignaturesSection() {
 
         <div className="mb-10 flex flex-wrap items-start gap-3 sm:gap-4">
           <figure className="w-[calc(50%-0.375rem)] max-w-[308px] overflow-hidden rounded-sm border border-border">
-            <img src={CAFE_PHOTOS.counterRoom} alt="Coffee bar and wooden shelving inside Coffee + Design Rabbit Hole" width={308} height={362} loading="lazy" decoding="async" className="block h-auto w-full" />
+            <PhotoImage src={CAFE_PHOTOS.counterRoom} alt="Coffee bar and wooden shelving inside Coffee + Design Rabbit Hole" width={308} height={362} className="block h-auto w-full" />
           </figure>
           <figure className="w-[calc(50%-0.375rem)] max-w-[308px] overflow-hidden rounded-sm border border-border">
-            <img src={CAFE_PHOTOS.cafeSeating} alt="Seating area and counter inside Coffee + Design Rabbit Hole" width={308} height={378} loading="lazy" decoding="async" className="block h-auto w-full" />
+            <PhotoImage src={CAFE_PHOTOS.cafeSeating} alt="Seating area and counter inside Coffee + Design Rabbit Hole" width={308} height={378} className="block h-auto w-full" />
           </figure>
         </div>
 
         {featured ? (
           <article className="group mb-10 grid overflow-hidden rounded-xl border border-border bg-card md:max-h-[540px] md:grid-cols-2">
             <div className="relative overflow-hidden">
-              <img src={featured.photo} alt={`${featured.name} — a Coffee + Design Rabbit Hole signature drink`} width={1024} height={1280} className="aspect-[4/5] h-full w-full object-cover object-center transition-transform duration-700 motion-safe:group-hover:scale-[1.03] md:aspect-auto" />
+              <PhotoImage src={featured.photo} alt={`${featured.name} — a Coffee + Design Rabbit Hole signature drink`} width={1024} height={1280} className="aspect-[4/5] h-full w-full object-cover object-center transition-transform duration-700 motion-safe:group-hover:scale-[1.03] md:aspect-auto" />
               <span className="absolute left-4 top-4 rounded-full bg-cherry px-3 py-1 font-sans text-[10px] font-bold uppercase tracking-[0.2em] text-cherry-foreground">Day-one icon</span>
             </div>
             <div className="flex flex-col justify-center p-6 sm:p-10">
@@ -58,7 +59,7 @@ export function SignaturesSection() {
           {rest.map((d, i) => (
             <article key={d.name} className="group overflow-hidden rounded-xl border border-border bg-card/60 transition duration-300 hover:-translate-y-1 hover:border-foreground/30 focus-within:ring-2 focus-within:ring-ring motion-reduce:transform-none">
               <div className="relative overflow-hidden">
-                <img src={d.photo} alt={`${d.name} — a Coffee + Design Rabbit Hole signature drink`} loading="lazy" width={1024} height={1280} className="aspect-[4/5] w-full object-cover object-center transition-transform duration-500 motion-safe:group-hover:scale-[1.04]" />
+                <PhotoImage src={d.photo} alt={`${d.name} — a Coffee + Design Rabbit Hole signature drink`} width={1024} height={1280} className="aspect-[4/5] w-full object-cover object-center transition-transform duration-500 motion-safe:group-hover:scale-[1.04]" />
                 <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-card to-transparent" />
                 <span className="absolute left-3 top-3 rounded-full bg-background/70 px-2.5 py-1 font-sans text-[10px] font-bold tracking-[0.2em] backdrop-blur">No. {String(i + 2).padStart(2, "0")}</span>
               </div>

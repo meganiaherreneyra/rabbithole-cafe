@@ -10,3 +10,8 @@
 # Real café photos
 - [x] Place the six original café photos across the opening, signatures, menu, and visit sections without adding a gallery.
 - [x] Preserve uncropped framing where practical and verify photo/video loading plus the existing menu and navigation interactions.
+
+# Photo loading and reviews
+- [ ] Add consistent lazy loading and accessible image fallbacks across site photos and marks.
+- [ ] Add short, attributed review excerpts from the Google Maps listing.
+- [ ] Verify image failure handling, loaded photos/video, and review links in desktop and mobile previews.
