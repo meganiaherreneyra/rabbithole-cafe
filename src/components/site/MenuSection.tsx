@@ -57,7 +57,7 @@ export function MenuSection() {
         </div>
 
         <div className="grid gap-8 lg:grid-cols-[220px_1fr] lg:gap-12">
-          <aside className="lg:sticky lg:top-24 lg:self-start">
+          <aside className="min-w-0 lg:sticky lg:top-24 lg:self-start">
             <p className="mb-3 hidden font-sans text-[10px] font-bold uppercase tracking-[0.25em] text-muted-foreground lg:block">
               Categories
             </p>
@@ -88,7 +88,7 @@ export function MenuSection() {
             </div>
           </aside>
 
-          <div>
+          <div className="min-w-0">
             <div className="mb-6 flex flex-col gap-4">
               <label className="relative block">
                 <span className="sr-only">Search the menu</span>
