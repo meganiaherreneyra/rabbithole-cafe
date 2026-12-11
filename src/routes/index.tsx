@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Header } from "@/components/site/Header";
 import { Hero } from "@/components/site/Hero";
+import { CafeAtmosphereSection } from "@/components/site/CafeAtmosphereSection";
 import { SignaturesSection } from "@/components/site/SignaturesSection";
 import { MatchaFilmSection } from "@/components/site/MatchaFilmSection";
 import { MenuSection } from "@/components/site/MenuSection";
@@ -44,6 +45,7 @@ function Index() {
       <Header />
       <main>
         <Hero />
+        <CafeAtmosphereSection />
         <SignaturesSection />
         <MatchaFilmSection />
         <MenuSection />

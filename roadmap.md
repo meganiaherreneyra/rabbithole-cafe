@@ -12,6 +12,10 @@
 - [x] Preserve uncropped framing where practical and verify photo/video loading plus the existing menu and navigation interactions.
 
 # Photo loading and reviews
-- [ ] Add consistent lazy loading and accessible image fallbacks across site photos and marks.
-- [ ] Add short, attributed review excerpts from the Google Maps listing.
+- [x] Add consistent lazy loading and accessible image fallbacks across site photos and marks.
+- [x] Add short, attributed review excerpts from the Google Maps listing.
 - [ ] Verify image failure handling, loaded photos/video, and review links in desktop and mobile previews.
+
+# Café atmosphere video
+- [ ] Add the supplied clip between the opening and signature best sellers, looping muted with controls and reduced-motion support.
+- [ ] Verify video playback, fallback poster, placement, and responsive fit on desktop and mobile.
